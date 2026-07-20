@@ -1,8 +1,11 @@
 source 'https://cdn.cocoapods.org/'
 
-platform :ios, '15.0'
+# GoogleNavigation 10.15.0 requires a minimum iOS deployment target of 16.0.
+platform :ios, '16.0'
 
 target 'GoogleNavSwiftXCFrameworkDemos' do
     project 'GoogleNavSwiftXCFrameworkDemos'
-    pod 'GoogleNavigation', '= 9.2.0'
+    # Pinned to the latest published Navigation SDK. The marker texture defect is confirmed live
+    # at 10.15.0, and this is the SDK whose bundled renderer the Marker Texture Churn sample tests.
+    pod 'GoogleNavigation', '= 10.15.0'
 end

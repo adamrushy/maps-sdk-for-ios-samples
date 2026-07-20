@@ -54,8 +54,14 @@ enum Samples {
         viewControllerClass: NavigationSessionViewController.self, title: "Navigation Session"),
     ]
 
+    let renderingSamples = [
+      Sample(
+        viewControllerClass: MarkerTextureChurnViewController.self, title: "Marker Texture Churn")
+    ]
+
     var sections = [
-      Section(name: "Navigation", samples: navigationSamples)
+      Section(name: "Navigation", samples: navigationSamples),
+      Section(name: "Rendering", samples: renderingSamples),
     ]
 
     return sections

@@ -27,6 +27,7 @@
 		AAC874534B8F30AD4E7A5E31 /* SideOfRoadViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F12CE7B597AC6A1DCF7896F1 /* SideOfRoadViewController.swift */; };
 		AF157D5A0FD4C291AF3B87BD /* MenuUIHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0163BD5B9A1B07873BF1AFF3 /* MenuUIHelpers.swift */; };
 		AFA47ED7ABA843986B2225B2 /* SDKDemoAPIKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F4F5EC505BBD6A25B59E4E /* SDKDemoAPIKey.swift */; };
+		BE4C733DC9C672B81522DF2E /* MarkerTextureChurnViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96E9A4E4159BD6CD4AF628B6 /* MarkerTextureChurnViewController.swift */; };
 		E1261AC6CA73CE535A6883F5 /* sdkdemos_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = E7E2098C9338CCEA5019C68E /* sdkdemos_icon.png */; };
 		F07CA9640BD3841B8A959C79 /* BaseSampleViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97CFEE69AB9CBD4876EAB882 /* BaseSampleViewController.swift */; };
 		F56132BC998B765F6233F232 /* SampleListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D56C0322BA0AE65C91FC3E1 /* SampleListViewController.swift */; };
@@ -50,6 +51,7 @@
 		77538FBE427713CB816C755A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		7AED462B824D8CF459C3A820 /* GoogleNavSwiftXCFrameworkDemos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoogleNavSwiftXCFrameworkDemos.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		821EB50DDBB1FEB45F54B146 /* sdkdemos_icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "sdkdemos_icon@2x.png"; sourceTree = "<group>"; };
+		96E9A4E4159BD6CD4AF628B6 /* MarkerTextureChurnViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MarkerTextureChurnViewController.swift; sourceTree = "<group>"; };
 		97CFEE69AB9CBD4876EAB882 /* BaseSampleViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseSampleViewController.swift; sourceTree = "<group>"; };
 		9B46CD816554630041C1D32E /* BasicNavigationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasicNavigationViewController.swift; sourceTree = "<group>"; };
 		A78AA50DA7CCEEDA35CD2E59 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -116,6 +118,7 @@
 				C42FB69B214FB18F5A67B950 /* RoutingOptionsViewController.swift */,
 				F12CE7B597AC6A1DCF7896F1 /* SideOfRoadViewController.swift */,
 				4819E459253950DAE6A0D537 /* StopoverViewController.swift */,
+				96E9A4E4159BD6CD4AF628B6 /* MarkerTextureChurnViewController.swift */,
 			);
 			path = Samples;
 			sourceTree = "<group>";
@@ -310,6 +313,7 @@
 				54A7283DE1892D3D78736CAF /* AppDelegate.swift in Sources */,
 				AFA47ED7ABA843986B2225B2 /* SDKDemoAPIKey.swift in Sources */,
 				745E78FEA809A2965D74B2CD /* SceneDelegate.swift in Sources */,
+				BE4C733DC9C672B81522DF2E /* MarkerTextureChurnViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
