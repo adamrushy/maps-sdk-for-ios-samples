@@ -2,7 +2,17 @@ source 'https://cdn.cocoapods.org/'
 
 platform :ios, '16.0'
 
+# Two demo projects live here, so CocoaPods needs the workspace named explicitly.
+workspace 'GoogleMapsSwiftDemos.xcworkspace'
+
+# Pinned to the latest published SDK so the repro pre-empts "please try a newer version".
+# CocoaPods resolves a single version across the whole Podfile, so both demo targets share it.
+target 'GoogleMapsSwiftDemos' do
+    project 'GoogleMapsSwiftDemos'
+    pod 'GoogleMaps', '= 10.15.0'
+end
+
 target 'GoogleMapsSwiftXCFrameworkDemos' do
     project 'GoogleMapsSwiftXCFrameworkDemos'
-    pod 'GoogleMaps', '= 10.10.0'
+    pod 'GoogleMaps', '= 10.15.0'
 end

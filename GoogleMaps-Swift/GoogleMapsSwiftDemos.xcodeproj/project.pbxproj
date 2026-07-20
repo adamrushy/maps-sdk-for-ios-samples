@@ -34,6 +34,7 @@
 		47F0AC7126A1B045383D2D1E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4886CC72C988DDBC1F268FD3 /* SceneDelegate.swift */; };
 		4A9F5DDF75B725448DB6B0EF /* PanoramaViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDABCFB71E0D9B75FA2091CF /* PanoramaViewController.swift */; };
 		4EA38ACBC98F34B1F0AF5BDD /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 922338CA529F228A03DE6422 /* UIKit.framework */; };
+		4FA2A756944307B640642FC5 /* MarkerTextureChurnViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EDBCA0DB08009FEAB5E4443 /* MarkerTextureChurnViewController.swift */; };
 		5016E68430C4B4F06ACA1596 /* SampleListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F342A6AF95FF580F924D74 /* SampleListViewController.swift */; };
 		525B19587DF2BA603DD472C9 /* step5.png in Resources */ = {isa = PBXBuildFile; fileRef = 24E559AA1425536C6D0ACF0D /* step5.png */; };
 		550FE98EC9032009D39A6EA1 /* FixedPanoramaViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1730B1B4AD1EF5754F84355B /* FixedPanoramaViewController.swift */; };
@@ -113,6 +114,7 @@
 		02A9E40F7B9F8AFC4EF0BB41 /* step1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = step1.png; sourceTree = "<group>"; };
 		03D1BEF5B3B6C6A990EA98C5 /* GeocoderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeocoderViewController.swift; sourceTree = "<group>"; };
 		0A676DB2BE6F08848CCC5F44 /* glow-marker@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "glow-marker@2x.png"; sourceTree = "<group>"; };
+		0EDBCA0DB08009FEAB5E4443 /* MarkerTextureChurnViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MarkerTextureChurnViewController.swift; sourceTree = "<group>"; };
 		0EDDB89D7FC679C6141D5F7F /* argentina-large.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "argentina-large.png"; sourceTree = "<group>"; };
 		1730B1B4AD1EF5754F84355B /* FixedPanoramaViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixedPanoramaViewController.swift; sourceTree = "<group>"; };
 		17C7DF8FF79FD6CE7012853F /* step4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = step4.png; sourceTree = "<group>"; };
@@ -275,6 +277,7 @@
 				962C5BE26208B06737B4653C /* TileLayerViewController.swift */,
 				4091BA2074B3B691B1AAD79F /* TrafficMapViewController.swift */,
 				69B644212DDBA2509AD4CF5A /* VisibleRegionViewController.swift */,
+				0EDBCA0DB08009FEAB5E4443 /* MarkerTextureChurnViewController.swift */,
 			);
 			path = Samples;
 			sourceTree = "<group>";
@@ -540,18 +543,13 @@
 			buildActionMask = 2147483647;
 			files = (
 			);
-			inputFileListPaths = (
-			);
 			inputPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-GoogleMapsSwiftDemos/Pods-GoogleMapsSwiftDemos-resources.sh",
-				"${PODS_ROOT}/GoogleMaps/Maps/Frameworks/GoogleMaps.xcframework/ios-arm64/GoogleMaps.framework/Resources/GoogleMaps.bundle",
-				"${PODS_ROOT}/GoogleMaps/Maps/Frameworks/GoogleMaps.xcframework/ios-arm64_x86_64-simulator/GoogleMaps.framework/Resources/GoogleMaps.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/GoogleMaps/GoogleMapsResources.bundle",
 			);
 			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-			);
 			outputPaths = (
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/GoogleMaps.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/GoogleMapsResources.bundle",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -608,6 +606,7 @@
 				76B15EA60EA7D5B327D47BF3 /* AppDelegate.swift in Sources */,
 				6FE45DC6C071ABCD078807F7 /* SDKConstants.swift in Sources */,
 				47F0AC7126A1B045383D2D1E /* SceneDelegate.swift in Sources */,
+				4FA2A756944307B640642FC5 /* MarkerTextureChurnViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

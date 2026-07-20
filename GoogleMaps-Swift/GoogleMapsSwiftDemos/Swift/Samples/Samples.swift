@@ -49,6 +49,9 @@ enum Samples {
     let overlaySamples = [
       Sample(viewControllerClass: MarkersViewController.self, title: "Markers"),
       Sample(viewControllerClass: CustomMarkersViewController.self, title: "Custom Markers"),
+      Sample(
+        viewControllerClass: MarkerTextureChurnViewController.self,
+        title: "Marker Texture Churn"),
       Sample(viewControllerClass: AnimatedUIViewMarkerViewController.self, title: "UIView Markers"),
       Sample(viewControllerClass: MarkerEventsViewController.self, title: "Marker Events"),
       Sample(viewControllerClass: MarkerLayerViewController.self, title: "Marker Layer"),
